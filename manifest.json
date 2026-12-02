@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-07-31T06:38:05Z",
+  "updated_at": "2026-12-02T01:10:45Z",
   "files": [
     {
       "path": "images/.gitkeep",
@@ -11,6 +11,11 @@
       "path": "pdfs/.gitkeep",
       "size": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "pdfs/cc408-2027-computer-exam-syllabus.pdf",
+      "size": 2393748,
+      "sha256": "b39f2ab1082d6b5cbb91764864cc3a023b5f41b0b15aa6ea6b459861624e05d0"
     }
   ]
 }
